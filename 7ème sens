@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mombo Mapaga Greg Parfait - Biographie & Citations</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #2c3e50;
+      color: #ecf0f1;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      background-color: #fff;
+      padding: 2rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    .photo {
+      max-width: 200px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 1.5rem;
+      object-fit: cover;
+      height: 200px;
+      width: 200px;
+      border: 3px solid #2c3e50;
+    }
+    h2 {
+      color: #2c3e50;
+      margin-top: 0;
+    }
+    blockquote {
+      font-style: italic;
+      color: #555;
+      border-left: 4px solid #2c3e50;
+      padding-left: 1rem;
+      margin: 1.5rem 0;
+      background-color: #f0f4f8;
+      border-radius: 4px;
+    }
+    footer {
+      text-align: center;
+      margin: 2rem 0;
+      color: #999;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mombo Mapaga Greg Parfait</h1>
+    <p>Jeune penseur gabonais & étudiant à l'UOB</p>
+  </header>
+  <main>
+    <!-- Image à remplacer par celle que tu fourniras -->
+    <img src="photo-placeholder.jpg" alt="Photo de Mombo Greg" class="photo" />
+    
+    <section>
+      <h2>Présentation</h2>
+      <p>
+        Né le 28 avril 2000 à Libreville, Gabon, Mombo Greg est un étudiant à l’Université Omar Bongo (UOB) connu pour sa débrouillardise (« fallaman ») et ses réflexions percutantes en français. 
+        Discret sur les réseaux sociaux, il partage ses idées via son compte Facebook Greg KLF.
+      </p>
+    </section>
+
+    <section>
+      <h2>Citations célèbres</h2>
+      <blockquote>
+        « Ce n’est pas la beauté du billet qui compte, c’est sa valeur. »
+      </blockquote>
+      <blockquote>
+        « Compter sur des gens qui comptent sur les autres, c’est comme faire confiance à des gens qui n’ont pas confiance en eux-mêmes. »
+      </blockquote>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 Mombo Mapaga Greg Parfait - Tous droits réservés
+  </footer>
+</body>
+</html>
